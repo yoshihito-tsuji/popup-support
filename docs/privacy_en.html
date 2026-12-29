@@ -163,7 +163,7 @@
         <p>The App can save a population pyramid as a PNG image. How the image is stored depends on the platform.</p>
         <ul>
             <li><strong>iOS</strong>: The App requests write-only permission to the Photo Library (adding photos only). It never reads or views existing photos in the library</li>
-            <li><strong>Android</strong>: The App writes the PNG image to its own temporary storage (cache) and passes it to an app you choose through the share menu. It does not read photos or other files on the device</li>
+            <li><strong>Android</strong>: If you choose to save to the device, the App saves the PNG image to your photos (Pictures/PoPuP) or to a location you select. If you choose to share, it writes the image to its own temporary storage (cache) and passes it to an app you choose. In either case, the App does not request access to your photos and does not read other photos or files on the device</li>
             <li><strong>Both</strong>: Saved images are never transmitted to any external server</li>
         </ul>
 
@@ -175,12 +175,12 @@
             <li><strong>License</strong>: Government statistical data is used in accordance with the Government of Japan Standard Terms of Use</li>
         </ul>
 
-        <h2>7. Map Functionality (iOS only)</h2>
-        <p>On iOS, the App can launch the Apple Maps app to view municipality locations. This feature is not available on Android.</p>
+        <h2>7. Map Functionality</h2>
+        <p>The map in the App is drawn only from data bundled within the App and does not connect to any external server. In addition, only if you enable it in Settings, the App can open the selected municipality in a maps app on your device (Apple Maps on iOS, or the maps app you use on Android).</p>
         <ul>
-            <li><strong>Operation</strong>: Only passes municipality names to the Apple Maps app</li>
+            <li><strong>Operation</strong>: Only passes the prefecture and municipality names to the maps app when you press the button</li>
             <li><strong>Location Information</strong>: The App itself does not acquire location information</li>
-            <li><strong>Privacy</strong>: Information handling within the Apple Maps app is governed by Apple's Privacy Policy</li>
+            <li><strong>Privacy</strong>: Information handling within the maps app is governed by the privacy policy of its provider, such as Apple</li>
         </ul>
 
         <h2>8. Children's Privacy</h2>
@@ -202,7 +202,7 @@
         <p>This web page uses GoatCounter to count page views. It does not use cookies and does not collect personally identifiable information. This statement concerns the web page only and does not affect the behavior of the PoPuP application itself.</p>
 
         <div class="footer">
-            <p><strong>Last Updated</strong>: December 27, 2026</p>
+            <p><strong>Last Updated</strong>: December 29, 2026</p>
         </div>
     </div>
 <!-- アクセス数の計測（GoatCounter）。Cookie不使用・個人を識別する情報は取得しない -->
